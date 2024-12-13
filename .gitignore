@@ -15,7 +15,6 @@
 
 # misc
 .DS_Store
-.env*
 /.idea
 .idea
 # debug
@@ -25,3 +24,4 @@ yarn-error.log*
 package-lock.json
 
 .now
+config.bat
